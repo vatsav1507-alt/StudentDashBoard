@@ -1,0 +1,62 @@
+[
+    {
+        "student_id": "62",
+        "name": "krishna chaitanya",
+        "subjects": {
+            "english": 5.0,
+            "python": 5.0
+        },
+        "study_date": "07-09-2026",
+        "total_hours": 10.0,
+        "average_hours": 5.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "61",
+        "name": "sadhik",
+        "subjects": {
+            "java": 5.0,
+            "linux": 5.0
+        },
+        "study_date": "07-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 5.0,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "55",
+        "name": "prabhas",
+        "subjects": {
+            "english": 6.0,
+            "telugu": 3.0
+        },
+        "study_date": "07-12-2026",
+        "total_hours": 9.0,
+        "average_hours": 4.5,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "07",
+        "name": "harsha",
+        "subjects": {
+            "hindi": 3.0,
+            "science": 3.0
+        },
+        "study_date": "07-12-2026",
+        "total_hours": 6.0,
+        "average_hours": 3.0,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "65",
+        "name": "koushik",
+        "subjects": {
+            "maths": 5.0,
+            "social": 5.0
+        },
+        "study_date": "07-12-2026",
+        "total_hours": 10.0,
+        "average_hours": 5.0,
+        "status": "Good Study Schedule"
+    }
+]
